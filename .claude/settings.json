@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(Start-Sleep -Seconds 6)",
+      "Bash(Invoke-WebRequest -Uri \"http://localhost:3000/dashboard/principal\" -UseBasicParsing -TimeoutSec 10)",
+      "Bash(Select-Object -ExpandProperty StatusCode)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/dashboard/principal)",
+      "Bash(echo \"EXIT:$?\")",
+      "PowerShell(\\(Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\" | Measure-Object -Line\\).Lines)",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; $lines.Count; $lines[1688..1695])",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; $lines[1690..1700] | ForEach-Object { \"$\\([array]::IndexOf\\($lines, $_\\)+1\\): $_\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; for \\($i = 1688; $i -le 1698; $i++\\) { \"$\\($i+1\\): $\\($lines[$i]\\)\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; for \\($i = 1670; $i -le 1693; $i++\\) { \"$\\($i+1\\): $\\($lines[$i]\\)\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; for \\($i = 1600; $i -le 1693; $i++\\) { \"$\\($i+1\\): $\\($lines[$i]\\)\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; for \\($i = 1290; $i -le 1340; $i++\\) { \"$\\($i+1\\): $\\($lines[$i]\\)\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; for \\($i = 655; $i -le 720; $i++\\) { \"$\\($i+1\\): $\\($lines[$i]\\)\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; for \\($i = 770; $i -le 840; $i++\\) { \"$\\($i+1\\): $\\($lines[$i]\\)\" })",
+      "PowerShell($lines = Get-Content \"f:\\\\school_update\\\\bidyaloy\\\\components\\\\dashboard\\\\teacher\\\\TeacherDashboard.tsx\"; $content = $lines -join \"`n\"; $idx1 = $content.IndexOf\\(\"const assignments = me.classAssignments\"\\); $idx2 = $content.LastIndexOf\\(\"const assignments = me.classAssignments\"\\); Write-Host \"First: $idx1, Last: $idx2\")",
+      "Bash(Get-ChildItem -Path \"f:\\\\school_update\\\\bidyaloy\\\\app\" -Directory)"
+    ]
+  }
+}
